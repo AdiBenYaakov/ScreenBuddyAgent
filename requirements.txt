@@ -1,0 +1,6 @@
+pandas
+numpy==1.24.3
+scikit-learn
+streamlit
+scipy
+matplotlib
